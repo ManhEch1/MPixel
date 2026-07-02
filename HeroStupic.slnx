@@ -56,13 +56,13 @@
   <Project Path="Unity.2D.Tooling.Editor.csproj" />
   <Project Path="Unity.VisualScripting.State.csproj" />
   <Project Path="Unity.InternalAPIEditorBridge.001.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="PlayFabEditorExtensions.csproj" />
   <Project Path="UnityEditor.UI.csproj" />
   <Project Path="Unity.RenderPipelines.Universal.2D.Editor.Overrides.csproj" />
   <Project Path="CFXRRuntime.csproj" />
   <Project Path="Unity.2D.Sprite.Editor.csproj" />
   <Project Path="NewAssembly.csproj" />
-  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="CFXRDemo.csproj" />
   <Project Path="PhotonUnityNetworking.Utilities.csproj" />
   <Project Path="CFXREditor.csproj" />

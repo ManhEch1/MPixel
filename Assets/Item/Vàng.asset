@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5b87c6a7fc1bfd47bc637df3333ef01, type: 3}
+  m_Name: "V\xE0ng"
+  m_EditorClassIdentifier: NewAssembly::ItemData
+  itemName: "V\xE0ng"
+  icon: {fileID: 3271692925405711974, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  description: "h\xE0ng l\u1ED3n"
+  isStackable: 1
+  maxStackSize: 99
+  rarity: 2
+  rarityColor: {r: 1, g: 0.17671032, b: 0, a: 1}
+  itemType: 1
